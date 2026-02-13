@@ -1,0 +1,29 @@
+{
+  "name": "bcr-sinpe-payment-verifier",
+  "version": "1.0.0",
+  "description": "Verificador de pagos SINPE móvil del Banco de Costa Rica mediante correo electrónico",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "sync": "node index.js",
+    "monitor": "node monitor.js"
+  },
+  "keywords": [
+    "sinpe",
+    "bcr",
+    "payment",
+    "verification",
+    "costa-rica"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "imap": "^0.8.19",
+    "mailparser": "^3.7.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
